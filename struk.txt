@@ -1,0 +1,7 @@
+=== STRUK PESANAN 
+Makanan: Nasi Goreng,20000.0
+Makanan: Bubur Ayam,10000.0
+Makanan: Bakso,20000.0
+Makanan: Nasi Goreng,20000.0
+Minuman: Es Teh,5000.0
+Total Biaya : 75000.0
